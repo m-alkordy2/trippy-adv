@@ -5,7 +5,7 @@ const About = () => {
         <>
             <Hero
                 backGround="/assets/img/aboutBg.jpg"
-                title="About"
+                title="About Us"
             />
         </>
     )
