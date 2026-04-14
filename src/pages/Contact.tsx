@@ -5,7 +5,7 @@ const Contact = () => {
         <>
             <Hero
                 backGround="/assets/img/contactBg.jpg"
-                title="Contact"
+                title="Contact Us"
                 />
         </>
     )
